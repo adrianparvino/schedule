@@ -1,0 +1,6 @@
+[submodule "schedule_fe"]
+	path = schedule_fe
+	url = git@github.com:adrianparvino/schedule_fe.git
+[submodule "schedule_be"]
+	path = schedule_be
+	url = git@github.com:adrianparvino/schedule_be.git
